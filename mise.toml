@@ -1,0 +1,2 @@
+[tasks."deploy:cloudflare"]
+run = 'bun run build && bunx wrangler deploy'
