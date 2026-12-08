@@ -1,5 +1,5 @@
 [tasks.preview]
 run = "bun run preview"
 
-[tasks."deploy:cloudflare"]
-run = 'bun run build && bunx wrangler deploy'
+[tasks."deploy:cf"]
+run = 'bun run deploy'
